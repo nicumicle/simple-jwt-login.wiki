@@ -1,0 +1,1 @@
+# Simple JWT Login – Login and Register to WordPress using JWT
