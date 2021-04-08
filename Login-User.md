@@ -1,5 +1,3 @@
-# Login User
-
 This plugin is customizable and offers you multiple methods to login to your website, based on multiple scenarios.
 
 In order to login, users have to send JWT. The plugin validates the JWT, and if everything is OK, it can extract the WordPress email address or user ID.
