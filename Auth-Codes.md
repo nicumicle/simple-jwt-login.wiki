@@ -15,3 +15,6 @@ The Auth codes contain 3 parts:
 
 #### Please note that, if you leave the expiration date blank, it will never expire.
 
+
+## Screenshot
+![](https://github.com/nicumicle/simple-jwt-login/blob/master/wordpress.org/assets/screenshot-7.png)
