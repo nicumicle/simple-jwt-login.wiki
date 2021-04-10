@@ -1,6 +1,19 @@
+## Description
+
 This plugin is customizable and offers you multiple methods to login to your website, based on multiple scenarios.
 
 In order to login, users have to send JWT. The plugin validates the JWT, and if everything is OK, it can extract the WordPress email address or user ID.
+
+## Endpoint
+
+#### Method: `GET`
+
+#### URL: `https://{{yoursite}}/?rest_route=/simple-jwt-login/v1/autologin&JWT={{JWT}}&AUTH_KEY={{AUTH_KEY_VALUE}}`
+
+
+## Screenshot
+
+![](https://github.com/nicumicle/simple-jwt-login/blob/master/wordpress.org/assets/screenshot-3.png)
 
 ## How to set up? 
 
