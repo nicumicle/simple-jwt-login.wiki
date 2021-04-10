@@ -49,5 +49,3 @@ If you want to make sure a token can not be used anymore, just revoke it. This e
 ## Screenshot
 
 ![](https://github.com/nicumicle/simple-jwt-login/blob/master/wordpress.org/assets/screenshot-6.png)
-
-## Features
