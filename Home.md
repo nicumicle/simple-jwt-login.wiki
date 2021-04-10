@@ -4,10 +4,10 @@
 </p>
 
 <p align="center">
-   This is the official documentation page for **simple-jwt-login** WordPress plugin.
+   This is the official documentation page for <b>simple-jwt-login</b> WordPress plugin.
 </p>
 <p align="center">
-   <a href="https://wordpress.org/plugins/simple-jwt-login/">Download plugin</a>
+   <a href="https://wordpress.org/plugins/simple-jwt-login/" target="_blank">Download plugin</a>
 </p>
 
 
